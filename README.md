@@ -1,2 +1,2 @@
-# mart-Notes-Privacy-Policy
+# Smart-Notes-Privacy-Policy
 Privacy Policy for Smart Notes App
